@@ -35,8 +35,6 @@ v1と同じJ-CHAT事前学習チェックポイントから，LLM-jpで独自に
 
 合成音声の生成にはLLM-jp-Zoom1でファインチューニングしたFireRedTTS-2を使用し，合成時のシステム側話者の参照音声にもLLM-jp-Zoom1から抜粋した一部の音声（音質を調整したもの）を使用しています．
 
-補足として，同じJ-CHAT事前学習チェックポイントから[合成データのみで追加学習した比較モデル](https://huggingface.co/llm-jp/llm-jp-moshi-v1.1-base-synthetic-ft)も用意しています．本プロジェクトの比較評価ではほぼ同程度の結果でしたが，日本語の全二重対話ベンチマークによる比較では，この比較モデルはv1.1-baseよりも相手の発話中に発話を開始しにくい傾向が見られました．詳細はリンク先を参照してください．
-
 ### LLM-jp-Moshi-v1.1-topic-prompted
 - **🤗 Model:** [llm-jp/llm-jp-moshi-v1.1-topic-prompted](https://huggingface.co/llm-jp/llm-jp-moshi-v1.1-topic-prompted)
 - **学習データ:**（話題ラベル・テキストプロンプト付き）
